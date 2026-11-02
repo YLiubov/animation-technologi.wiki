@@ -1,7 +1,4 @@
-Welcome to the animation-technologi wiki!
-
-# Rive: a game engine for graphics and interfaces
-https://rive.app/
+# [Rive](https://rive.app/): a game engine for graphics and interfaces
 
 Rive is a platform for creating interactive graphics and animations for games, applications, and interfaces. It brings together tools for both designers and developers, with finished projects saved in a compact `.riv` format that works across various platforms.
 
